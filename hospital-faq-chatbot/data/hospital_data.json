@@ -1,0 +1,343 @@
+{
+  "hospital_name": "CityCare General Hospital",
+  "address": "123 Health Avenue, Medical District, Mumbai - 400001",
+  "phone": "+91-22-4567-8900",
+  "email": "info@citycarehospital.com",
+  "website": "www.citycarehospital.com",
+  "emergency": {
+    "ambulance": "+91-22-4567-9111",
+    "emergency_room": "+91-22-4567-9112",
+    "poison_control": "+91-22-4567-9113",
+    "blood_bank": "+91-22-4567-9114"
+  },
+  "opd_timings": {
+    "weekdays": "8:00 AM - 8:00 PM",
+    "saturday": "8:00 AM - 2:00 PM",
+    "sunday": "Emergency & OPD (limited) - 9:00 AM - 1:00 PM",
+    "registration_cutoff": "30 minutes before closing"
+  },
+  "visiting_hours": {
+    "general_wards": "4:00 PM - 7:00 PM",
+    "icu": "11:00 AM - 12:00 PM & 4:00 PM - 5:00 PM (2 visitors max)",
+    "pediatric": "10:00 AM - 12:00 PM & 4:00 PM - 6:00 PM"
+  },
+  "insurance": {
+    "accepted_providers": [
+      "Star Health",
+      "HDFC ERGO",
+      "ICICI Lombard",
+      "Max Bupa",
+      "Care Health",
+      "New India Assurance",
+      "Oriental Insurance",
+      "CGHS",
+      "ESIC",
+      "Ayushman Bharat (PM-JAY)"
+    ],
+    "cashless_available": true,
+    "documents_required": [
+      "Valid photo ID",
+      "Insurance card / policy copy",
+      "Pre-authorization letter (if applicable)",
+      "Referral letter (for some plans)"
+    ],
+    "claims_desk_hours": "9:00 AM - 6:00 PM (Mon-Sat)",
+    "claims_desk_phone": "+91-22-4567-8920"
+  },
+  "departments": [
+    {
+      "name": "Cardiology",
+      "floor": "3rd Floor, Block A",
+      "phone": "+91-22-4567-8801",
+      "description": "Heart diseases, chest pain, hypertension, arrhythmia, and cardiac surgery."
+    },
+    {
+      "name": "Neurology",
+      "floor": "4th Floor, Block A",
+      "phone": "+91-22-4567-8802",
+      "description": "Brain and nervous system disorders, headaches, seizures, stroke."
+    },
+    {
+      "name": "Orthopedics",
+      "floor": "2nd Floor, Block B",
+      "phone": "+91-22-4567-8803",
+      "description": "Bone, joint, and muscle injuries, fractures, arthritis, sports injuries."
+    },
+    {
+      "name": "Pediatrics",
+      "floor": "1st Floor, Block C",
+      "phone": "+91-22-4567-8804",
+      "description": "Medical care for infants, children, and adolescents."
+    },
+    {
+      "name": "Gynecology & Obstetrics",
+      "floor": "2nd Floor, Block C",
+      "phone": "+91-22-4567-8805",
+      "description": "Women's health, pregnancy, childbirth, and reproductive care."
+    },
+    {
+      "name": "Dermatology",
+      "floor": "1st Floor, Block A",
+      "phone": "+91-22-4567-8806",
+      "description": "Skin conditions, allergies, hair and nail disorders."
+    },
+    {
+      "name": "Gastroenterology",
+      "floor": "3rd Floor, Block B",
+      "phone": "+91-22-4567-8807",
+      "description": "Digestive system disorders, liver, stomach, and intestinal issues."
+    },
+    {
+      "name": "Pulmonology",
+      "floor": "4th Floor, Block B",
+      "phone": "+91-22-4567-8808",
+      "description": "Lung and respiratory conditions, asthma, COPD, breathing difficulties."
+    },
+    {
+      "name": "Ophthalmology",
+      "floor": "Ground Floor, Block A",
+      "phone": "+91-22-4567-8809",
+      "description": "Eye care, vision problems, cataracts, glaucoma."
+    },
+    {
+      "name": "ENT",
+      "floor": "Ground Floor, Block B",
+      "phone": "+91-22-4567-8810",
+      "description": "Ear, nose, and throat conditions, hearing loss, sinus issues."
+    },
+    {
+      "name": "Psychiatry",
+      "floor": "5th Floor, Block A",
+      "phone": "+91-22-4567-8811",
+      "description": "Mental health, anxiety, depression, stress management."
+    },
+    {
+      "name": "Emergency Medicine",
+      "floor": "Ground Floor, Emergency Wing",
+      "phone": "+91-22-4567-9112",
+      "description": "24/7 emergency care for critical and life-threatening conditions."
+    },
+    {
+      "name": "General Medicine",
+      "floor": "1st Floor, Block B",
+      "phone": "+91-22-4567-8812",
+      "description": "General health checkups, fever, common illnesses, chronic disease management."
+    },
+    {
+      "name": "Urology",
+      "floor": "3rd Floor, Block C",
+      "phone": "+91-22-4567-8813",
+      "description": "Urinary tract, kidney, and male reproductive system disorders."
+    },
+    {
+      "name": "Oncology",
+      "floor": "5th Floor, Block B",
+      "phone": "+91-22-4567-8814",
+      "description": "Cancer diagnosis, treatment, chemotherapy, and radiation therapy."
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Rajesh Mehta",
+      "department": "Cardiology",
+      "qualification": "MD, DM (Cardiology)",
+      "availability": {
+        "monday": "10:00 AM - 2:00 PM",
+        "tuesday": "10:00 AM - 2:00 PM",
+        "wednesday": "Off",
+        "thursday": "10:00 AM - 2:00 PM",
+        "friday": "10:00 AM - 1:00 PM",
+        "saturday": "Off"
+      },
+      "consultation_fee": 1500
+    },
+    {
+      "name": "Dr. Priya Sharma",
+      "department": "Cardiology",
+      "qualification": "MD, DM (Cardiology)",
+      "availability": {
+        "monday": "Off",
+        "tuesday": "3:00 PM - 7:00 PM",
+        "wednesday": "10:00 AM - 2:00 PM",
+        "thursday": "Off",
+        "friday": "3:00 PM - 7:00 PM",
+        "saturday": "10:00 AM - 1:00 PM"
+      },
+      "consultation_fee": 1200
+    },
+    {
+      "name": "Dr. Anil Verma",
+      "department": "Neurology",
+      "qualification": "MD, DM (Neurology)",
+      "availability": {
+        "monday": "11:00 AM - 3:00 PM",
+        "tuesday": "Off",
+        "wednesday": "11:00 AM - 3:00 PM",
+        "thursday": "11:00 AM - 3:00 PM",
+        "friday": "Off",
+        "saturday": "10:00 AM - 12:00 PM"
+      },
+      "consultation_fee": 1800
+    },
+    {
+      "name": "Dr. Sunita Rao",
+      "department": "Pediatrics",
+      "qualification": "MD (Pediatrics)",
+      "availability": {
+        "monday": "9:00 AM - 1:00 PM",
+        "tuesday": "9:00 AM - 1:00 PM",
+        "wednesday": "9:00 AM - 1:00 PM",
+        "thursday": "Off",
+        "friday": "9:00 AM - 1:00 PM",
+        "saturday": "9:00 AM - 12:00 PM"
+      },
+      "consultation_fee": 800
+    },
+    {
+      "name": "Dr. Vikram Singh",
+      "department": "Orthopedics",
+      "qualification": "MS (Orthopedics)",
+      "availability": {
+        "monday": "2:00 PM - 6:00 PM",
+        "tuesday": "2:00 PM - 6:00 PM",
+        "wednesday": "Off",
+        "thursday": "2:00 PM - 6:00 PM",
+        "friday": "2:00 PM - 5:00 PM",
+        "saturday": "Off"
+      },
+      "consultation_fee": 1000
+    },
+    {
+      "name": "Dr. Meera Patel",
+      "department": "Gynecology & Obstetrics",
+      "qualification": "MD (Obstetrics & Gynecology)",
+      "availability": {
+        "monday": "10:00 AM - 2:00 PM",
+        "tuesday": "10:00 AM - 2:00 PM",
+        "wednesday": "10:00 AM - 2:00 PM",
+        "thursday": "Off",
+        "friday": "10:00 AM - 2:00 PM",
+        "saturday": "10:00 AM - 12:00 PM"
+      },
+      "consultation_fee": 1000
+    },
+    {
+      "name": "Dr. Arjun Desai",
+      "department": "General Medicine",
+      "qualification": "MD (Internal Medicine)",
+      "availability": {
+        "monday": "8:00 AM - 12:00 PM",
+        "tuesday": "8:00 AM - 12:00 PM",
+        "wednesday": "8:00 AM - 12:00 PM",
+        "thursday": "8:00 AM - 12:00 PM",
+        "friday": "8:00 AM - 12:00 PM",
+        "saturday": "8:00 AM - 10:00 AM"
+      },
+      "consultation_fee": 600
+    },
+    {
+      "name": "Dr. Kavita Nair",
+      "department": "Dermatology",
+      "qualification": "MD (Dermatology)",
+      "availability": {
+        "monday": "Off",
+        "tuesday": "11:00 AM - 3:00 PM",
+        "wednesday": "11:00 AM - 3:00 PM",
+        "thursday": "Off",
+        "friday": "11:00 AM - 3:00 PM",
+        "saturday": "11:00 AM - 1:00 PM"
+      },
+      "consultation_fee": 900
+    },
+    {
+      "name": "Dr. Rohit Gupta",
+      "department": "Pulmonology",
+      "qualification": "MD, DM (Pulmonology)",
+      "availability": {
+        "monday": "3:00 PM - 7:00 PM",
+        "tuesday": "Off",
+        "wednesday": "3:00 PM - 7:00 PM",
+        "thursday": "3:00 PM - 7:00 PM",
+        "friday": "Off",
+        "saturday": "10:00 AM - 12:00 PM"
+      },
+      "consultation_fee": 1100
+    },
+    {
+      "name": "Dr. Deepa Iyer",
+      "department": "Psychiatry",
+      "qualification": "MD (Psychiatry)",
+      "availability": {
+        "monday": "4:00 PM - 7:00 PM",
+        "tuesday": "4:00 PM - 7:00 PM",
+        "wednesday": "Off",
+        "thursday": "4:00 PM - 7:00 PM",
+        "friday": "4:00 PM - 7:00 PM",
+        "saturday": "Off"
+      },
+      "consultation_fee": 1200
+    }
+  ],
+  "symptom_department_map": [
+    {
+      "symptoms": ["chest pain", "heart palpitation", "shortness of breath", "high blood pressure", "hypertension", "irregular heartbeat", "heart attack"],
+      "department": "Cardiology"
+    },
+    {
+      "symptoms": ["headache", "migraine", "seizure", "numbness", "paralysis", "dizziness", "memory loss", "stroke", "tremor"],
+      "department": "Neurology"
+    },
+    {
+      "symptoms": ["bone pain", "joint pain", "fracture", "sprain", "back pain", "knee pain", "arthritis", "sports injury", "muscle pain"],
+      "department": "Orthopedics"
+    },
+    {
+      "symptoms": ["child fever", "child cough", "vaccination", "child growth", "baby illness", "pediatric", "infant"],
+      "department": "Pediatrics"
+    },
+    {
+      "symptoms": ["pregnancy", "menstrual", "gynecological", "fertility", "prenatal", "obstetric", "menopause"],
+      "department": "Gynecology & Obstetrics"
+    },
+    {
+      "symptoms": ["skin rash", "acne", "eczema", "hair loss", "skin allergy", "itching", "psoriasis", "fungal infection"],
+      "department": "Dermatology"
+    },
+    {
+      "symptoms": ["stomach pain", "nausea", "vomiting", "diarrhea", "constipation", "acid reflux", "liver problem", "indigestion", "bloating"],
+      "department": "Gastroenterology"
+    },
+    {
+      "symptoms": ["cough", "breathing difficulty", "asthma", "wheezing", "lung infection", "bronchitis", "pneumonia"],
+      "department": "Pulmonology"
+    },
+    {
+      "symptoms": ["eye pain", "blurred vision", "red eye", "cataract", "glaucoma", "vision problem"],
+      "department": "Ophthalmology"
+    },
+    {
+      "symptoms": ["ear pain", "hearing loss", "sinus", "sore throat", "nose bleed", "tonsil", "throat infection"],
+      "department": "ENT"
+    },
+    {
+      "symptoms": ["anxiety", "depression", "stress", "insomnia", "panic attack", "mental health", "mood swing"],
+      "department": "Psychiatry"
+    },
+    {
+      "symptoms": ["fever", "cold", "flu", "fatigue", "general weakness", "body ache", "diabetes", "thyroid"],
+      "department": "General Medicine"
+    },
+    {
+      "symptoms": ["urinary problem", "kidney stone", "blood in urine", "frequent urination", "kidney pain"],
+      "department": "Urology"
+    },
+    {
+      "symptoms": ["cancer", "tumor", "chemotherapy", "oncology", "lump", "unexplained weight loss"],
+      "department": "Oncology"
+    },
+    {
+      "symptoms": ["severe injury", "unconscious", "accident", "poisoning", "severe bleeding", "emergency"],
+      "department": "Emergency Medicine"
+    }
+  ]
+}

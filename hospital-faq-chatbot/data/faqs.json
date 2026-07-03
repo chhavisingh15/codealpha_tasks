@@ -1,0 +1,147 @@
+[
+  {
+    "category": "general",
+    "question": "What are the hospital visiting hours?",
+    "answer": "Visiting hours at CityCare General Hospital:\n• General Wards: 4:00 PM - 7:00 PM\n• ICU: 11:00 AM - 12:00 PM & 4:00 PM - 5:00 PM (max 2 visitors)\n• Pediatric Ward: 10:00 AM - 12:00 PM & 4:00 PM - 6:00 PM\nPlease carry a valid ID and follow infection control guidelines."
+  },
+  {
+    "category": "general",
+    "question": "Where is the hospital located?",
+    "answer": "CityCare General Hospital is located at 123 Health Avenue, Medical District, Mumbai - 400001.\n\nContact: +91-22-4567-8900 | info@citycarehospital.com\nWebsite: www.citycarehospital.com\n\nParking is available in the basement (B1 & B2) with 500+ slots. Valet service is available at the main entrance."
+  },
+  {
+    "category": "general",
+    "question": "Does the hospital have a pharmacy?",
+    "answer": "Yes, our 24/7 in-house pharmacy is located on the Ground Floor near the main lobby. It stocks all essential medicines and accepts most insurance cards for cashless billing."
+  },
+  {
+    "category": "general",
+    "question": "Is there a cafeteria or food service?",
+    "answer": "Yes! Our cafeteria 'HealthBite' on the Ground Floor serves nutritious meals from 7:00 AM to 9:00 PM. Room service is available for in-patients. A juice bar and snack counter are also available near the OPD waiting area."
+  },
+  {
+    "category": "opd_timings",
+    "question": "What are the OPD timings?",
+    "answer": "OPD Timings at CityCare General Hospital:\n• Monday to Friday: 8:00 AM - 8:00 PM\n• Saturday: 8:00 AM - 2:00 PM\n• Sunday: Emergency & limited OPD - 9:00 AM - 1:00 PM\n\nRegistration closes 30 minutes before OPD closing time. Online appointment booking is available 24/7."
+  },
+  {
+    "category": "opd_timings",
+    "question": "When does OPD registration close?",
+    "answer": "OPD registration closes 30 minutes before the end of OPD hours. For weekday OPD (closes 8:00 PM), last registration is at 7:30 PM. We recommend booking an appointment online to avoid waiting."
+  },
+  {
+    "category": "opd_timings",
+    "question": "Is OPD open on Sunday?",
+    "answer": "Yes, limited OPD services are available on Sundays from 9:00 AM to 1:00 PM. Emergency services operate 24/7. For specialist consultations on Sunday, please book in advance as availability is limited."
+  },
+  {
+    "category": "emergency",
+    "question": "What is the emergency contact number?",
+    "answer": "Emergency Contacts at CityCare General Hospital:\n🚑 Ambulance: +91-22-4567-9111\n🏥 Emergency Room: +91-22-4567-9112\n☠️ Poison Control: +91-22-4567-9113\n🩸 Blood Bank: +91-22-4567-9114\n\nEmergency services are available 24/7. Do not hesitate to call in case of a medical emergency."
+  },
+  {
+    "category": "emergency",
+    "question": "How do I call an ambulance?",
+    "answer": "To request an ambulance, call our 24/7 helpline at +91-22-4567-9111. Provide your location, patient condition, and contact number. Our ambulances are equipped with advanced life support and typically arrive within 15-20 minutes in the city area."
+  },
+  {
+    "category": "emergency",
+    "question": "Is the emergency room open 24 hours?",
+    "answer": "Yes, our Emergency Department in the Emergency Wing (Ground Floor) is open 24 hours a day, 7 days a week. It is staffed with emergency medicine specialists and trauma care teams at all times."
+  },
+  {
+    "category": "insurance",
+    "question": "Which insurance providers are accepted?",
+    "answer": "CityCare General Hospital accepts cashless treatment from major insurance providers including:\n• Star Health, HDFC ERGO, ICICI Lombard, Max Bupa, Care Health\n• New India Assurance, Oriental Insurance\n• CGHS, ESIC, Ayushman Bharat (PM-JAY)\n\nFor other providers, reimbursement claims are supported. Visit the Insurance Desk on Ground Floor (9 AM - 6 PM, Mon-Sat) or call +91-22-4567-8920."
+  },
+  {
+    "category": "insurance",
+    "question": "What documents are needed for insurance claims?",
+    "answer": "Documents required for insurance/cashless treatment:\n1. Valid photo ID (Aadhaar/PAN/Passport)\n2. Insurance card or policy copy\n3. Pre-authorization letter (if required by your insurer)\n4. Referral letter (for some corporate/Government plans)\n\nVisit the Insurance Claims Desk on Ground Floor for assistance."
+  },
+  {
+    "category": "insurance",
+    "question": "Does the hospital support cashless treatment?",
+    "answer": "Yes, cashless treatment is available for most major insurance providers and TPAs. Pre-authorization can be obtained at our Insurance Desk (Ground Floor) during working hours (9 AM - 6 PM, Mon-Sat). For planned admissions, we recommend initiating pre-auth 24-48 hours in advance."
+  },
+  {
+    "category": "insurance",
+    "question": "Is Ayushman Bharat accepted here?",
+    "answer": "Yes, CityCare General Hospital is empaneled under Ayushman Bharat (PM-JAY). Eligible beneficiaries can avail cashless treatment. Please carry your Ayushman card and Aadhaar for verification at the registration counter."
+  },
+  {
+    "category": "appointment",
+    "question": "How do I book an appointment?",
+    "answer": "You can book an appointment through:\n1. **This chatbot** - Say 'book appointment' and follow the steps\n2. **Phone** - Call +91-22-4567-8900 (8 AM - 8 PM)\n3. **Walk-in** - Visit the OPD registration counter\n4. **Website** - www.citycarehospital.com/book\n\nOnline bookings receive priority in the queue. Please arrive 15 minutes before your slot."
+  },
+  {
+    "category": "appointment",
+    "question": "Can I cancel or reschedule my appointment?",
+    "answer": "Yes, appointments can be cancelled or rescheduled up to 2 hours before the scheduled time. Call +91-22-4567-8900 or use the chatbot. Late cancellations may incur a fee for specialist consultations."
+  },
+  {
+    "category": "appointment",
+    "question": "What is the appointment booking fee?",
+    "answer": "Online/chatbot appointment booking is free. Consultation fees vary by doctor and department (₹600 - ₹1800). Payment can be made at the billing counter before consultation. Some insurance plans cover consultation fees."
+  },
+  {
+    "category": "doctor_availability",
+    "question": "Which doctors are available today?",
+    "answer": "DOCTOR_AVAILABILITY_DYNAMIC"
+  },
+  {
+    "category": "doctor_availability",
+    "question": "Is Dr. Rajesh Mehta available?",
+    "answer": "DOCTOR_LOOKUP_DYNAMIC"
+  },
+  {
+    "category": "doctor_availability",
+    "question": "Show me cardiology doctors and their schedule",
+    "answer": "DEPARTMENT_DOCTORS_DYNAMIC:Cardiology"
+  },
+  {
+    "category": "doctor_availability",
+    "question": "What are the consultation fees?",
+    "answer": "Consultation fees at CityCare General Hospital:\n• General Medicine: ₹600\n• Pediatrics: ₹800\n• Dermatology: ₹900\n• Orthopedics: ₹1,000\n• Gynecology: ₹1,000\n• Pulmonology: ₹1,100\n• Cardiology: ₹1,200 - ₹1,500\n• Psychiatry: ₹1,200\n• Neurology: ₹1,800\n\nFees may vary for follow-up visits. Insurance may cover these costs."
+  },
+  {
+    "category": "departments",
+    "question": "What departments are available in the hospital?",
+    "answer": "DEPARTMENTS_LIST_DYNAMIC"
+  },
+  {
+    "category": "departments",
+    "question": "Where is the cardiology department?",
+    "answer": "DEPARTMENT_INFO_DYNAMIC:Cardiology"
+  },
+  {
+    "category": "departments",
+    "question": "Tell me about the neurology department",
+    "answer": "DEPARTMENT_INFO_DYNAMIC:Neurology"
+  },
+  {
+    "category": "departments",
+    "question": "Which floor is pediatrics on?",
+    "answer": "DEPARTMENT_INFO_DYNAMIC:Pediatrics"
+  },
+  {
+    "category": "lab",
+    "question": "What are the lab and diagnostic timings?",
+    "answer": "Laboratory & Diagnostic Services:\n• Pathology Lab: 7:00 AM - 8:00 PM (Mon-Sat), 7 AM - 1 PM (Sun)\n• Radiology (X-Ray, CT, MRI): 24/7 for emergencies; routine 8 AM - 8 PM\n• Blood tests: Fasting samples collected from 7:00 AM\n\nReports are available online within 24-48 hours at www.citycarehospital.com/reports"
+  },
+  {
+    "category": "lab",
+    "question": "How can I get my test reports?",
+    "answer": "Test reports can be accessed through:\n1. Online portal: www.citycarehospital.com/reports (login with registered mobile number)\n2. Collect from Lab Reception (Ground Floor) after 24-48 hours\n3. WhatsApp delivery (opt-in during sample collection)\n\nFor urgent reports, contact the lab at +91-22-4567-8930."
+  },
+  {
+    "category": "billing",
+    "question": "What payment methods are accepted?",
+    "answer": "We accept:\n• Cash, Credit/Debit Cards, UPI (GPay, PhonePe, Paytm)\n• Net Banking, NEFT/RTGS\n• Insurance cashless (major TPAs)\n• Corporate credit arrangements\n\nBilling counters are on Ground Floor (OPD) and each ward floor for in-patients."
+  },
+  {
+    "category": "admission",
+    "question": "How do I get admitted to the hospital?",
+    "answer": "For planned admission:\n1. Get an admission recommendation from your consulting doctor\n2. Visit the Admission Desk (Ground Floor) with ID, insurance documents, and doctor's note\n3. Choose room category (General, Semi-Private, Private, Deluxe, ICU)\n4. Pay advance deposit as per room category\n\nFor emergency admission, go directly to the Emergency Wing."
+  }
+]
